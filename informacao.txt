@@ -1,0 +1,42 @@
+</section>
+        <section>
+            <h2>About me</h2>
+            <p>My name is <strong>Fernando Cau</strong>. I am 35 years old, <abbr title="Capital of Mozambique">live in Maputo, Mozambique</abbr>, and am married to Isaltina Portugal. As a dedicated professional with a passion for technology, I build innovative digital solutions using languages such as <strong><a href="https://books.google.nl/books?hl=pt-BR&lr=&id=zWNyDgAAQBAJ&oi=fnd&pg=PR1&dq=javascript&ots=IBDhD1OaiR&sig=pO2IMyiLCeVECQRm7wA9f_PMR60&redir_esc=y#v=onepage&q=javascript&f=false" target="_blank" rel="noopener noreferer">JavaScript</a></strong> and <strong><a href="https://books.google.nl/books?hl=pt-BR&lr=&id=eZmtBAAAQBAJ&oi=fnd&pg=PA5&dq=python&ots=VFUtulIlmp&sig=nx8_NRkmFEzUs0qyfcHGXa4r0Ts&redir_esc=y#v=onepage&q=python&f=false" target="_blank" rel="noopener noreferer">Python</a></strong>, combined with a solid grasp of Artificial Intelligence, to transform complex ideas into efficient and scalable applications.</p>
+            <p>Driven by a constant curiosity and a commitment to technical excellence, I always strive to make a positive impact through code; below are my social media profiles for further contact and collaboration opportunities.</p>
+        </section>
+
+        <section>
+            <h2>Core Technologies</h2>
+            <dl>
+                <dt><strong>JavaScript</strong></dt>
+                <dd>Interactive WEB applications and modern Frontend/Beckend development.</dd>
+                <dt><strong>Python</strong></dt>
+                <dd>Automation, backend logic, and data-driven solutions.</dd>
+                <dt><strong>Artificial Intelligence</strong></dt>
+                <dd>Integrating intelligent models to solve complex problems efficiently.</dd>
+            </dl>
+        </section>
+
+        <section>
+            <h2>Social Media &amp; contact</h2>
+            <ul>
+                <li><a href="[https://wa.me/258844551679](https://wa.me/258844551679)" target="_blank" rel="noopener noreferer"><i class="bi bi-whatsapp"></i>WhatsApp</a></li>
+                <li><a href="(https://www.linkedin.com/in/fcau)" target="_blank" rel=noopener noreferer><i class="bi bi-linkedin"></i>LinkedIn</a></li>
+                <li><a href="https://github.com" target="_blank" rel="noopener noreferer"><i class="bi bi-github"></i>LinkedIn</a></li>
+                <li><a href="#" target="_blank" rel="noopener noreferer"><i class="bi bi-youtube"></i>GitHub</a></li>
+                <li><a href="#" target="_blank" rel="noopener noreferer"><i class="bi bi-twitter-x"></i>X</a></li>
+            </ul>
+        </section>
+
+        <section>
+            <details>
+                <summary>Quick contact info</summary>
+                <address>
+                    Location: Maputo, Mozambique<br> Direct WhatsApp: <a href="tel:+258844551679">+258 84 455 1679</a>
+                </address>
+            </details>
+        </section>
+
+            <footer>
+                <p><small>&copy; 2026 Fernando Cau. Built with pure HTMl5</small></p>
+            </footer>

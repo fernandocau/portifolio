@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="favicon-16x16.png" type="image/x-icon">
+    <title>Fernando Cau | Software Developer</title>
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    <div class="container">
+        <nav class="navbar">
+            <span class="Logo">FC<span class="ponto">.</span></span>
+            <ul>
+                <li><a href="#sobre">About</a></li>
+                <li><a href="#competencias">Skills</a></li>
+                <li><a href="#projectos">Projects</a></li>
+                <li><a href="#contacto">Contact</a></li>
+            </ul>
+        </nav>
+    
+        <header id="sobre" class="perfil-header">
+            <figure>
+                <img src="Fernando Cau pic.png" alt="Foto de perfil de Fernando Cau">
+                <figcaption><i class="bi bi-geo-alt-fill"></i> Maputo, Mozambique</figcaption>
+            </figure>
+            <div class="perfil-info">
+                <span class="badge-status">Available for new projects</span>
+                <h1>Fernando Cau</h1>
+                <h2>Software Developer &amp; AI Enthusiast</h2>
+                <p>Passionate about building clean, accessible, and responsive web applications using modern HTML5, CSS3, and JavaScript, while exploring Artificial Intelligence solutions.</p>
+                <ul class="social-links">
+                    <li><a href="https://wa.me/258844551679" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i> WhatsApp</a></li>
+                    <li><a href="https://www.linkedin.com/in/fcau" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i> LinkedIn</a></li>
+                    <li><a href="https://github.com" target="_blank" rel="noopener noreferrer"><i class="bi bi-github"></i> GitHub</a></li>
+                </ul>
+            </div>
+        </header>
+
+        <main>
+            <section id="competencias">
+                <h2><i class="bi bi-code-slash"></i> Tech Stack &amp; Focus</h2>
+                <div class="skills-grid">
+                    <span class="skill-tag"><i class="bi bi-filetype-html"></i> HTML5 Semântico</span>
+                    <span class="skill-tag"><i class="bi bi-filetype-css"></i> CSS3 (Flexbox &amp; Grid)</span>
+                    <span class="skill-tag"><i class="bi bi-filetype-js"></i> JavaScript (In Progress)</span>
+                    <span class="skill-tag"><i class="bi bi-robot"></i> AI &amp; Prompt Engineering</span>
+                    <span class="skill-tag"><i class="bi bi-git"></i> Git &amp; GitHub</span>
+                </div>
+            </section>
+
+            <section id="projectos">
+                <h2><i class="bi bi-folder2-open"></i> Featured Projects</h2>
+                <div class="projectos-grid">
+                    <article class="projecto-card">
+                        <div class="projectos-topo">
+                            <i class="bi bi-person-badge icon-projecto"></i>
+                            <a href="#" target="_blank" rel="noopener noreferrer" aria-label="ver codigo"><i class="bi bi-box-arrow-up-right"></i></a>
+                        </div>
+                        <h3>Personal Tech Portfolio</h3>
+                        <p>Minimalist responsive portfolio built from scratch with semantic HTML5 and modern CSS3 variables, without frameworks.</p>
+                        <div class="projecto-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                        </div>
+                    </article>
+
+                    <article class="projecto-card">
+                        <div class="projectos-topo">
+                            <i class="bi bi-layout-text-window-reverse icon-projecto"></i>
+                            <a href="#" target="_blank" rel="noopener noreferrer" aria-label="ver codigo"><i class="bi bi-box-arrow-up-right"></i></a>
+                        </div>
+                        <h3>Web Layout Labs</h3>
+                        <p>Collection of practical exercises mastering CSS Grid, Flexbox alignment, responsive typography, and interactive forms.</p>
+                        <div class="projecto-tags">
+                            <span>Flexbox</span>
+                            <span>CSS Grid</span>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section id="contacto">
+                <h2><i class="bi bi-envelope"></i> Get in Touch</h2>
+                <details>
+                    <summary>View direct contact details &amp; location</summary>
+                    <address>
+                        <p><strong>Location:</strong> Maputo, Mozambique</p>
+                        <p><strong>WhatsApp:</strong> +258 84 455 1679</p>
+                    </address>
+                </details>
+
+                <form class="form-contacto" action="#" method="post">
+                    <div class="campo-grupo">
+                        <label for="nome">Your Name</label>
+                        <input type="text" id="nome" name="nome" placeholder="Ex: Ana Silva" required>
+                    </div>
+                    <div class="campo-grupo">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" placeholder="Ex: ana@email.com" required>
+                    </div>
+                    <div class="campo-grupo">
+                        <label for="mensagem">Message</label>
+                        <textarea id="mensagem" name="mensagem" rows="4" placeholder="Write your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-enviar"><i class="bi bi-send"></i> Send Message</button>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Fernando Cau. Built with HTML5 &amp; CSS3 in Maputo.</p>
+        </footer>
+    </div>
+</body>
+</html>
